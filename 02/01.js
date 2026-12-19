@@ -31,3 +31,6 @@ const lastCharacter = subject[subject.length - 1];
 console.log(lastCharacter);
 
 const learningIsFunSentence = "Learning is fun.";
+
+console.log("Here are examples of finding the positions of substrings in the sentence.");
+console.log(learningIsFunSentence.indexOf("Learning"));
